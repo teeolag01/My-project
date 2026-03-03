@@ -1,0 +1,818 @@
+
+
+<html>
+<head>
+     <title>Artistry Haven Site</title> 
+
+
+<style>
+
+*{
+    font-family: "Montserrat", sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    line-height: 1.5;
+    
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+body{
+    overflow-x: hidden;
+}
+
+
+
+/* hero-section */
+
+.header-cont{
+    background: linear-gradient(to right, #0000ff,
+     #ff0000);
+    width: 100vw;
+    height: 80vh;
+    color:#fff;
+    position: relative;
+    
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    position:sticky;
+    top:0;
+    left:0;
+    right:0;
+    z-index:10;
+   
+}
+
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+.nav-links li a{
+    text-decoration: none;
+    color:#fff;
+    font-weight: 500;
+    font-size: 15px;
+
+}
+
+.nav-links li a:hover{
+    color:#000;
+    background-color: #fff;
+    padding: 10px;
+   
+}
+
+.caption{
+    margin:13% 10%;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight:100;
+}
+
+
+.bg-special{
+    background-color: #fff9c4;
+    color:#333;
+}
+.section-heading {
+    text-align: center;
+    margin:50px 0px 20px 0px;
+    font-size: 2rem;
+}
+
+.section-heading1 {
+    text-align: center;
+    margin:50px 0px 20px 0px;
+    font-size: 2rem;
+    animation: head 4s infinite;}
+
+@keyframes head {
+25% {transform: translateX(-25%);}
+50% {transform: translateX(0%);}
+75% {transform: translateX(25%)}
+}
+.section-heading-border{
+    width:100px;
+    height: 4px;
+    background-color: #ff6f61;
+    margin:0 auto 30px auto;
+}
+.services{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+    text-align: center;
+    padding: 50px;
+}
+
+
+.service{
+padding:20px;
+box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+border-radius:10px;
+}
+
+
+/*gallery section*/
+.gallery{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.gallery img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.service img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+.header-cont{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("image art 1.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 90vh;
+    color:#fff;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.caption{
+    margin: auto;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 300;
+    max-width: 800px;
+}
+.caption h1{
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+.navbar{
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+.nav-links li a{
+    transition: all 0.3s ease;
+}
+
+.nav-links li a:hover{
+    color:#000;
+    background-color:#fff;
+    padding:10px 15px;
+    border-radius: 5px;
+}
+.services{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+    text-align: center;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.service{
+    padding:30px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+    border-radius:15px;
+    background:#fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    width: 300px;
+}
+
+.service:hover{
+    transform: translateY(-10px);
+    box-shadow: 0px 15px 30px rgba(0,0,0,0.2);
+}
+
+.service img{
+    width:80px;
+    margin-bottom:15px;
+}
+.gallery{
+    padding:40px;
+}
+
+.gallery-item img{
+    width:250px;
+    height:250px;
+    object-fit: cover;
+    border-radius:15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-item img:hover{
+    transform: scale(1.08);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+}
+.service-cont{
+    background:#f8f9fa;
+    padding-bottom:60px;
+}
+@media(max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        gap:15px;
+    }
+
+    .services{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-item img{
+        width: 90%;
+        height: auto;
+    }
+
+}
+/* NAVBAR SHADOW ON SCROLL */
+.navbar.scrolled{
+    background: rgba(0,0,0,0.9);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* DARK MODE */
+body.dark-mode{
+    background:#111;
+    color:#eee;
+}
+
+body.dark-mode .service{
+    background:#1e1e1e;
+}
+
+body.dark-mode .navbar{
+    background:#000;
+}
+
+#darkToggle{
+    background:#fff;
+    border:none;
+    padding:8px 12px;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+body.dark-mode #darkToggle{
+    background:#333;
+    color:#fff;
+}
+
+/* HAMBURGER MENU */
+.menu-toggle{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+    color:white;
+}
+
+@media(max-width:768px){
+
+    .nav-links{
+        position:absolute;
+        top:70px;
+        right:-100%;
+        flex-direction:column;
+        background:#000;
+        width:200px;
+        padding:20px;
+        transition:0.4s;
+    }
+
+    .nav-links.active{
+        right:0;
+    }
+
+    .menu-toggle{
+        display:block;
+    }
+}
+
+/* SCROLL REVEAL */
+.reveal{
+    opacity:0;
+    transform:translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* LIGHTBOX */
+.lightbox{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.9);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    visibility:hidden;
+    transition:0.3s;
+    z-index:999;
+}
+
+.lightbox img{
+    max-width:90%;
+    max-height:80%;
+    border-radius:10px;
+}
+
+.lightbox.active{
+    opacity:1;
+    visibility:visible;
+}
+
+.header-cont{
+    position:relative;
+    height:100vh;
+    overflow:hidden;
+}
+
+.bg-video{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.header-cont::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    z-index:-1;
+}
+
+.service{
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color:white;
+}
+
+.navbar{
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.3);
+}
+
+.service-cont{
+    background: linear-gradient(-45deg, #ff6f61, #6a11cb, #2575fc, #ff6f61);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.spinner{
+    width:60px;
+    height:60px;
+    border:6px solid #fff;
+    border-top:6px solid transparent;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    0%{transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+
+/*testimonial Section*/
+.testimonials{
+    display: flex;      
+    justify-content: center;
+    gap:20px;
+    text-align: center ;
+    padding: 50px;      
+}
+
+.testimonial-img{
+    width: 100px;
+    height:100px;
+    border-radius:50%;
+
+}
+
+.testimonial{
+        background-color:#f8f9fa;
+        border: 1px solid #c9c9c9;
+        border-radius:10px;
+        padding:20px;
+
+}
+
+/*team section*/
+
+.team{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding:50px;
+}
+
+.team img{
+
+    width:300px;
+    border-radius: 10px;
+}
+
+/*footer*/
+
+.footer-cont{
+
+    background-color:#3333;
+    color:#ffff;
+    text-align: center;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;  
+}
+
+</style>
+</head>
+
+<body>
+    <div class="lightbox" id="lightbox">
+    <img src="" alt="Preview">
+</div>
+
+    <!-- hero-section -->
+    <header class="header-cont">
+        <nav class="navbar">
+            <div class="logo">
+                <h2>Artistry Haven</h2>
+            </div>
+
+     <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#team">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="caption">
+<h1><span class="bg-special">Dive into a world</span> 
+    where colors come alive, and <span class="bg-special">
+        imagination takes flight</span></h1>
+        </div>
+    </header>
+
+<!--Services Section-->
+<section class="service-cont">
+    <h2 class="section-heading">Our Services</h2>
+    <div class="section-heading-border"></div>
+
+    <div class="services">
+
+        <div class="service">
+            <div class="service-icon">
+                <img src="images art 9.jpg" alt="">
+            </div>
+            <h3>Painting</h3>
+            <p>Explore a vibrant collection of paintings that capture 
+            the essence of creativity and emotion.</p>
+        </div>
+
+        <div class="service">
+            <div class="service-icon">
+                <img src="image art 2.jpg" alt="">
+            </div>
+            <h3>Sculpture</h3>
+            <p>Discover intricate sculptures that bring form and texture to life, showcasing artistic mastry.</p>
+        </div>
+
+        <div class="service">
+            <div class="service-icon">
+                <img src="image art 7.jpg" alt="">
+            </div>
+            <h3>Digital Art</h3>
+            <p>Dive into the realm of digital artistry, where technology meets imagination to create stuning visual.</p>
+        </div>
+
+    </div>
+
+</section>
+<!--end of section-->
+<!---gallery section-->
+
+<section class="gallery-cont" id="gallery">
+    <h2 class="section-heading">Gallery</h2>
+    <div class="section-heading-border"></div>
+
+    <div class="gallery">
+
+
+        <div class="gallery-item">
+            <a href="image art 1.jpg" target="_blank">
+                <img src="image art 1.jpg" alt="Art 1">
+            </a>
+        </div>
+       
+   
+
+    
+        <div class="gallery-item">
+            <a href="image art 3.jpg" target="_blank">
+                <img src="image art 3.jpg" alt="Art 2">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image art.jpg" target="_blank">
+                <img src="image art.jpg" alt="Art 3">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image of sculture.jpg" target="_blank">
+                <img src="image of sculture.jpg"  alt="Art 4">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image art 4.jpg" target="_blank">
+                <img src="image art 4.jpg" alt="Art 5">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image art 5.jpg" target="_blank">
+                <img src="image art 5.jpg" alt="Art 6">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image art 7.jpg" target="_blank">
+                <img src="image art 7.jpg" alt="Art 7">
+            </a>
+        </div>
+
+
+    
+        <div class="gallery-item">
+            <a href="image 6.jpg" target="_blank">
+                <img src="image 6.jpg" alt="Art 8">
+            </a>
+        </div>
+    
+
+    
+        <div class="gallery-item">
+            <a href="image art 1.jpg" target="_blank">
+                <img src="image art 1.jpg" alt="Art 9">
+            </a>
+        </div>
+    
+
+
+        <div class="gallery-item">
+            <a href="images art 10.jpg" target="_blank">
+                <img src="images art 10.jpg" alt="Art 10">
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!--Gallery Sections ends-->
+
+<!--Testimonial Section-->
+<Section class="testimonials-cont">
+    <h2 class="section-heading1">what our clients say</h2>
+    <div class="section-heading-border"></div>
+
+    <div class="testimonials">
+        <div class="testimonial">
+            <img src="image art 3.jpg" alt=""
+            class="testimonial-img">
+            <p> "Artistry Haven transformed my living space-between with their stunning paintings truly a havenfor art lovers!</p>
+            <h4>-sarah-L.</h4>
+        </div>
+
+         <div class="testimonial">
+            <img src="image art 2.jpg" alt=""
+            class="testimonial-img">
+            <p> "The Scultures i Purrchased are exquistes. The Craftsmanship and Attention to details are unparalled</p>
+            <h4>-samson-R.</h4>
+        </div>
+         <div class="testimonial">
+            <img src="image art 7.jpg" alt=""
+            class="testimonial-img">
+        <p> "i was blown away by the digital art collection. The creativity abd innovation are truly inspiring."</p>
+            <h4>-Eilly R.</h4>
+        </div>
+    </div>
+
+
+</Section>
+
+
+<script>
+
+// NAVBAR SHADOW ON SCROLL
+window.addEventListener("scroll", function(){
+    document.querySelector(".navbar").classList.toggle("scrolled", window.scrollY > 50);
+});
+
+// DARK MODE TOGGLE
+document.getElementById("darkToggle").addEventListener("click", function(){
+    document.body.classList.toggle("dark-mode");
+});
+
+// HAMBURGER MENU
+const toggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
+
+toggle.addEventListener("click", function(){
+    navLinks.classList.toggle("active");
+});
+
+// SCROLL REVEAL
+window.addEventListener("scroll", reveal);
+
+function reveal(){
+    const reveals = document.querySelectorAll(".reveal");
+
+    for(let i=0; i<reveals.length; i++){
+        const windowHeight = window.innerHeight;
+        const revealTop = reveals[i].getBoundingClientRect().top;
+        const revealPoint = 100;
+
+        if(revealTop < windowHeight - revealPoint){
+            reveals[i].classList.add("active");
+        }
+    }
+}
+
+// LIGHTBOX
+const galleryImages = document.querySelectorAll(".gallery-item img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = lightbox.querySelector("img");
+
+galleryImages.forEach(image => {
+    image.addEventListener("click", () => {
+        lightbox.classList.add("active");
+        lightboxImg.src = image.src;
+    });
+});
+
+lightbox.addEventListener("click", () => {
+    lightbox.classList.remove("active");
+});
+
+</script>
+
+<section class="service-cont reveal">
+<section class="gallery-cont reveal" id="gallery">
+<header class="header-cont">
+    
+    <video autoplay muted loop class="bg-video">
+        <source src="art-video.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar">
+        <div class="logo">
+            <h2>Artistry Haven</h2>
+        </div>
+
+<div class="menu-toggle">☰</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+<button id="darkToggle">🌙</button>
+
+    <div class="caption">
+        <h1>
+            <span class="bg-special">Dive into a world</span> 
+            where colors come alive, and 
+            <span class="bg-special">imagination takes flight</span>
+        </h1>
+    </div>
+
+    <div id="loader">
+    <div class="spinner"></div>
+</div>
+<!--Our team section-->
+<section class="team-cont"  id="team">
+<h2 class="section-heading">our Team</h2>
+<div class="section-heading-border"></div>
+<div class="teams">
+    <div class="team">
+          <img src="image art 5.jpg"alt="">
+        <h3>Joseph less</h3>
+        <p>Founder</p>
+    </div>
+
+    <div class="team">
+        <img src="image art 3.jpg"alt="">
+        <h3>Anna lopez</h3>
+        <p>Designer</p>
+    </div>
+
+     <div class="team">
+        <img src="image art.jpg"alt="">
+        <h3>Samson lee</h3>
+        <p>Developer</p>
+    </div>
+</div>
+
+</section>
+
+<!--footer section-->
+<footer class="footer-cont">
+    <div class="footer-col">
+        <h2>Artistry Haven</h2>
+    </div>
+
+    <div class="footer-col">
+        <h3>contact us</h3>
+        <p>778-998-3467</p>
+        <p>artistryhaven@gmail.com</p>
+        <p>10 free st JKL LU</p>
+    </div>
+
+    <div class="footer-col">
+        <h3>contact us</h3>
+        icons
+    </div>
+</footer>
+</header>
+
+
+</body>
+</html>
